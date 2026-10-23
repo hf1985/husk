@@ -107,7 +107,7 @@ public class RigAccessibilityService extends AccessibilityService {
                     try {
                         while (serverRunning) {
                             Socket c = ss.accept();
-                            try { serve(c.getInputStream(), c.getOutputStream()); }
+                            try { c.setSoTimeout(5000); serve(c.getInputStream(), c.getOutputStream()); }
                             catch (Throwable t) { Log.e(TAG, "serve(tcp)", t); }
                             finally { try { c.close(); } catch (Throwable ig) { } }
                         }
