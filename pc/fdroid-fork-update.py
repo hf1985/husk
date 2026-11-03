@@ -6,7 +6,7 @@ Spejler `fdroid/co.xplat.husk.yml` op i forken `hf16/f-droid` på branch
 fdroiddata er for stor, og hele proceduren står i `docs/BUILD.md` afsnit 7.
 
 Brug:
-    export GL_TOKEN="$(bash ~/Tools/vault2/vault2.sh get 'tool: gitlab/token.txt' \
+    export GL_TOKEN="$(bash ~/Tools/vault2/vault2.sh get 'tool: gitlab/token.txt' </dev/null \
         | grep -oE 'glpat-[A-Za-z0-9_.-]+' | head -1)"
     py -3.11 pc/fdroid-fork-update.py fdroid/co.xplat.husk.yml -m "commit-besked"
 

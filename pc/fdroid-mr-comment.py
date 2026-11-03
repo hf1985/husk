@@ -2,7 +2,7 @@
 """Post en kommentar på fdroiddata-MR'en fra en fil, eller erstat dens beskrivelse.
 
 Brug:
-    export GL_TOKEN="$(bash ~/Tools/vault2/vault2.sh get 'tool: gitlab/token.txt' \
+    export GL_TOKEN="$(bash ~/Tools/vault2/vault2.sh get 'tool: gitlab/token.txt' </dev/null \
         | grep -oE 'glpat-[A-Za-z0-9_.-]+' | head -1)"
     py -3.11 pc/fdroid-mr-comment.py svar.md --mr 49350 \
         --adversarisk "hvad blev gennemgået, og hvad fandt den"

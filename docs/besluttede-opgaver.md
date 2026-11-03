@@ -71,7 +71,7 @@ Tokenet er tomt som standard, så kilde-IP-ACL'en er eneste spærre – og den l
 1. Generér ét token pr. enhed (mindst 24 tegn, alfanumerisk – `ControlServer.sanitizeToken`
    stripper alt andet).
 2. Gem dem i vaulten som login-items **FØR** du sætter dem:
-   `bash Tools/vault2/vault2.sh put-login "Husk token 702SO" husk <fil>` (og for `SM-A102U1`).
+   `bash ~/Tools/vault2/vault2.sh put-login "Husk token 702SO" husk <fil>` (og for `SM-A102U1`).
    Aldrig i en fil i repoet.
 3. Fra 1.4: sæt tokenet i appens felt »Adgangstoken« (Gem), eller hent/sæt det med
    `/token/request` og godkend på telefonen. Værdien bor i appens prefs (`husk`/`token`) og
